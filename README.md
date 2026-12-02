@@ -1,23 +1,44 @@
+<div align="center">
+
 # HBING.uk Network Testing
 
-This repository documents authorized, controlled research into network routing, packet handling, and source-address validation. It is intended for network engineers and security researchers working within an explicitly approved test scope.
+**Controlled network validation for authorized environments.**
 
-## Testing scope
+Research notes and project information for network engineers and security teams conducting approved routing and source-address validation tests.
 
-- Source-address validation in isolated labs or specifically authorized test environments
-- BGP and routing behavior in controlled environments
-- Test planning, measurement, and responsible reporting
+</div>
 
-## Authorization and safety
+---
 
-Run tests only on systems and networks you own or where you have written authorization covering the source addresses, destinations, traffic limits, and test window. Keep experiments isolated, coordinate with the relevant network operators, monitor traffic, and stop if activity leaves the agreed scope.
+## What this project covers
 
-Do not use this project for denial-of-service, reflection or amplification, evasion, or unsolicited traffic to third-party networks. Do not disable network safeguards on shared or public infrastructure.
+| Area | Focus |
+| --- | --- |
+| **Source validation** | Controlled checks of how a test network handles source addresses |
+| **Routing research** | BGP and packet-handling behavior in isolated or approved environments |
+| **Test practice** | Scoping, measurement, monitoring, and responsible reporting |
 
-## Capacity and upstream policies
+## Dedicated test environment
 
-Available bandwidth, BGP features, source-address handling, and filtering policies depend on the specific service and network. Confirm capabilities and testing permissions directly with the relevant provider before any test. This repository does not claim a particular throughput, default public source spoofing, or upstream authorization.
+Need a dedicated server for a controlled validation exercise? Contact **HBING.uk** to discuss whether a suitable environment is available. Confirm specifications, permitted source and destination ranges, traffic limits, test window, and written authorization with the relevant operators before testing.
+
+Any source-address behavior is limited to the exact approved scope. This project does not advertise unrestricted spoofing capability or imply that a hosting provider or upstream network has approved a test.
+
+## Safe testing checklist
+
+Before a test, make sure that you:
+
+- Own the systems and networks involved, or have written authorization for them.
+- Record approved source addresses, destinations, traffic limits, and the test window.
+- Isolate the test, coordinate with network operators, and monitor traffic.
+- Stop immediately if activity leaves the approved scope.
+
+Do not use this project for denial-of-service, reflection or amplification, evasion, or unsolicited traffic to third-party networks. Do not disable safeguards on shared or public infrastructure.
+
+## Capacity and provider policies
+
+Performance, BGP features, source-address handling, and filtering vary by server and provider. Confirm current capabilities and permissions directly with the relevant operators. No throughput figure, default public spoofing capability, or upstream authorization is claimed here.
 
 ## About
 
-Project notes associated with HBING.uk. The name does not imply that any provider or upstream has approved a test; authorization must be obtained for each applicable environment and scope.
+Project notes associated with **HBING.uk**. All testing must remain within the written authorization for the specific environment and scope.
